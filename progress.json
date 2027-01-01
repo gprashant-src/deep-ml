@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T04:14:43.140Z",
+  "generated_at": "2027-01-01T06:12:48.272Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1667,6 +1667,19 @@
       "last_pushed_at": "2026-11-25T04:14:42.737Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:417": {
+      "kind": "problem",
+      "id": "417",
+      "title": "Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/417",
+      "path": "problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound",
+      "first_solved_at": "2027-01-01T06:12:48.269Z",
+      "last_pushed_at": "2027-01-01T06:12:48.269Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
